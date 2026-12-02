@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "updated": "2026-12-02",
   "priceCaps": [
     {
@@ -254,7 +254,7 @@
         "status": "active",
         "technology": "AGR",
         "operator": "EDF Energy",
-        "note": "Heysham 1 due to close March 2027; Heysham 2 March 2030",
+        "note": "Heysham 1 and 2 both due to close March 2030 (Heysham 1 extended in July 2026)",
         "bmUnits": [
           "T_HEYM11",
           "T_HEYM12",
@@ -272,7 +272,7 @@
         "status": "active",
         "technology": "AGR",
         "operator": "EDF Energy",
-        "note": "Due to close March 2027",
+        "note": "Due to close March 2030 (extended in July 2026)",
         "bmUnits": [
           "T_HRTL-1",
           "T_HRTL-2"
