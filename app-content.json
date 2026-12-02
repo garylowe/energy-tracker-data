@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 3,
-  "updated": "2026-11-25",
+  "revision": 4,
+  "updated": "2026-12-02",
   "priceCaps": [
     {
       "from": "2026-07-01",
@@ -369,10 +369,10 @@
             "box": "amber",
             "icon": "lightbulb",
             "body": [
-              "HPC's CfD was agreed in 2013 at **£92.50/MWh in 2012 prices**. Indexed for inflation, that's roughly {amber:£130/MWh} today (it had already been indexed to £128.09 by 2024).",
-              "At current wholesale prices of ~£80–120/MWh, HPC would be {red:more expensive than the market}. Once it is generating, the LCCC would pay EDF the shortfall, roughly {red:£250m–£1.3bn per year} at those prices (our estimate).",
+              "HPC's CfD was agreed in 2013 at **£92.50/MWh in 2012 prices**. Indexed for inflation like other CfDs (about ×1.47 since 2012), that's roughly {amber:£135/MWh} today, and it keeps rising with inflation until the plant starts.",
+              "At typical recent wholesale prices of ~£80–120/MWh, HPC would be {red:more expensive than the market}. Once it is generating, the LCCC would pay EDF the shortfall, roughly {red:£250m–£1.3bn per year} at those prices (our estimate).",
               "Over 35 years and ~25.7 TWh/year output, the total support bill could be around {red:£9–45bn} if prices stayed in that range (our estimate), though payments reverse when prices spike (at 2022 prices, EDF would have been paying back).",
-              "The argument for HPC is long-term price stability: consumers are protected from future gas spikes. The argument against is that the strike price was set when renewables were far more expensive; recent offshore wind CfDs (2022–24 rounds) are roughly {green:£54–85/MWh} in today's money, well below HPC."
+              "The argument for HPC is long-term price stability: consumers are protected from future gas spikes. The argument against is that the strike price was set when renewables were far more expensive; recent offshore wind CfDs (2022–26 rounds) are roughly {green:£54–94/MWh} in today's money, well below HPC."
             ],
             "footnote": "EDF says HPC will supply around 7% of Britain's electricity. Despite the cost, it provides firm, weather-independent generation that wind and solar cannot, and that has real system value."
           }
